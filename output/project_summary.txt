@@ -1,0 +1,10 @@
+DATA CLEANING AND VISUALIZATION PROJECT
+
+Original Dataset Rows: 25
+Cleaned Dataset Rows: 23
+Missing Values Initially: 3
+Duplicate Records Found: 0
+Outliers Detected: 2
+Remaining Missing Values: 0
+
+Project Completed Successfully!
